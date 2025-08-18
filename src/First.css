@@ -1,0 +1,50 @@
+.first-container {
+  background-color: #e8f5e9; /* Light green */
+  border: 1px solid #c8e6c9;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.first-container h2 {
+  color: #1a4314; /* Dark green */
+  margin-top: 0;
+}
+
+.first-container p {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.location-selector {
+  margin: 20px 0;
+}
+
+.location-selector select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-left: 10px;
+}
+
+.flower-list {
+  margin-top: 20px;
+}
+
+.flower-list h3 {
+  color: #1a4314;
+}
+
+.flower-list ul {
+  list-style-type: circle;
+  display: inline-block;
+  text-align: left;
+  color: #1a4314;
+  font-weight: bold;
+}
+
+.flower-list li {
+  margin: 5px 0;
+}
